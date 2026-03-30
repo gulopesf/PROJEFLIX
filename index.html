@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeflix — Selecionar Perfil</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Fundo animado com partículas -->
+    <div class="bg-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Grade decorativa -->
+    <div class="grid-overlay"></div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="logo">
+            <span class="logo-proj">PROJE</span><span class="logo-flix">FLIX</span>
+        </div>
+        <nav class="header-nav">
+            <input type="checkbox" id="theme-check" hidden>
+            <label for="theme-check" id="theme-toggle" title="Alternar tema">
+                <span class="toggle-icon theme-moon">🌙</span>
+                <span class="toggle-icon theme-sun">☀️</span>
+            </label>
+        </nav>
+    </header>
+
+    <!-- Linha decorativa -->
+    <div class="hero-line"></div>
+
+    <main>
+        <div class="hero-text">
+            <p class="tagline">Sua experiência começa aqui</p>
+            <h1>Quem está assistindo?</h1>
+        </div>
+
+        <section aria-label="Perfis disponíveis">
+            <nav class="profiles">
+                <a href="#modal" class="profile">
+                    <div class="profile-ring"></div>
+                    <figure>
+                        <img src="/assets/Imagem - Perfil 1.png" alt="Imagem de um garoto de pele clara e cabelo castanho claro, usando um boné azul">
+                        <figcaption>Gustavo</figcaption>
+                    </figure>
+                </a>
+                <a href="#modal" class="profile">
+                    <div class="profile-ring"></div>
+                    <figure>
+                        <img src="/assets/Imagem - Perfil 2.png" alt="Imagem de uma garota de pele escura e cabelo preto, usando um boné azul">
+                        <figcaption>Vitoria</figcaption>
+                    </figure>
+                </a>
+                <a href="#modal" class="profile">
+                    <div class="profile-ring"></div>
+                    <figure>
+                        <img src="/assets/Imagem - Perfil 3.png" alt="Imagem de um garoto de pele escura e sem cabelo">
+                        <figcaption>Marcos</figcaption>
+                    </figure>
+                </a>
+                <a href="#modal" class="profile">
+                    <div class="profile-ring"></div>
+                    <figure>
+                        <img src="/assets/Imagem - Perfil 4.png" alt="Imagem de um garoto de pele clara e cabelo azul">
+                        <figcaption>Thiago</figcaption>
+                    </figure>
+                </a>
+            </nav>
+        </section>
+
+        <!-- Linha divisória decorativa -->
+        <div class="divider">
+            <span></span><p>Gerenciar perfis</p><span></span>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>© 2025 Projeflix. Todos os direitos reservados.</p>
+        <p class="footer-sub">Streaming premium para o mundo inteiro.</p>
+    </footer>
+
+    <!-- Modal -->
+    <div id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-box">
+            <div class="modal-icon">🚀</div>
+            <h2 id="modal-title">Página em construção</h2>
+            <p class="modal-message">Estamos desenvolvendo algo incrível para você. A melhor experiência de streaming do mundo está chegando em breve!</p>
+            <a href="#!" id="modal-close">Voltar aos perfis</a>
+        </div>
+    </div>
+
+</body>
+</html>
